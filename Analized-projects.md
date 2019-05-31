@@ -2,7 +2,7 @@
 Lincs to project overview pages in SonarQube
 
 ## Heineken
-* *Heineken*all projects http://hot-sonar.virtoway.com/projects?sort=-analysis_date
+* **Heineken** all projects http://hot-sonar.virtoway.com/projects?sort=-analysis_date
   * **Heineken Common solution** http://hot-sonar.virtoway.com/projects?search=hot&sort=-analysis_date
     * Modules http://hot-sonar.virtoway.com/projects?search=hot-module&sort=-analysis_date
     * Storefront http://hot-sonar.virtoway.com/projects?search=hot-storefront&sort=-analysis_date
