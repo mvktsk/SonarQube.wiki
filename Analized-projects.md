@@ -13,10 +13,10 @@ Lincs to project overview pages in SonarQube
     * Storefront http://hot-sonar.virtoway.com/projects?search=hei-storefront&sort=-analysis_date
     * Theme http://hot-sonar.virtoway.com/projects?search=hei-theme&sort=-analysis_date
 
-  * **Heineken APAC** http://hot-sonar.virtoway.com/projects?search=hot&sort=-analysis_date
-    * Modules http://hot-sonar.virtoway.com/projects?search=hot-module&sort=-analysis_date
-    * Storefront http://hot-sonar.virtoway.com/projects?search=hot-storefront&sort=-analysis_date
-    * Theme http://hot-sonar.virtoway.com/projects?search=hot-theme&sort=-analysis_date
+  * **Heineken APAC** http://hot-sonar.virtoway.com/projects?search=hap&sort=-analysis_date
+    * Modules http://hot-sonar.virtoway.com/projects?search=hap-module&sort=-analysis_date
+    * Storefront http://hot-sonar.virtoway.com/projects?search=hap-storefront&sort=-analysis_date
+    * Theme http://hot-sonar.virtoway.com/projects?search=hap-theme&sort=-analysis_date
 
   * **Heineken Nigeria** http://hot-sonar.virtoway.com/projects?search=hng&sort=-analysis_date
     * Modules http://hot-sonar.virtoway.com/projects?search=hng-module&sort=-analysis_date
