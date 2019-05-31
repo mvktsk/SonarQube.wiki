@@ -1,7 +1,8 @@
 
-| |Warning| Error| Warning| Error| Warning| Error| Warning| Error|
+
+|Metric|Red|Red|Orange|Orange|Green|Green|Blue|Blue|
 |-|-|-|-|-|-|-|-|-|
-| Metric <td colspan=2>Red <td colspan=2>Orange <td colspan=2>Green <td colspan=2>Blue
+| |Warning| Error| Warning| Error| Warning| Error| Warning| Error|
 |Coverage                          |    |       0%|     |       0%|     20%|    |       80%|    |
 |Coverage on New Code              |	|	0%|	|	0%|	20%|	|	80%|	|
 |Duplicated Lines (%)              |	|	25%|	|	20%|	|	10%|	|	10%|
